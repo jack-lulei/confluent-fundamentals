@@ -1,17 +1,22 @@
 plugins {
-  id 'java'
-  id 'application'
+    id 'java'
+    id 'application'
 }
 
-mainClassName = 'clients.VehiclePositionConsumer'
+java {
+    // Updating these to match your actual Java 17 environment
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+application {
+    mainClass = 'clients.VehiclePositionConsumer'
+}
 
 repositories {
     mavenCentral()
     maven { url 'https://packages.confluent.io/maven/' }
 }
-
-sourceCompatibility = 1.8
-targetCompatibility = 1.8
 
 dependencies {
     implementation group: 'org.apache.kafka', name: 'kafka-clients', version: '3.1.1'

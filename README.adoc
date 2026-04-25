@@ -10,3 +10,5 @@ $ *git clone \
     https://github.com/confluentinc/training-fundamentals-src.git \
     ~/confluent-fundamentals*
 --
+
+Notes: https://training.confluent.io/learn/courses/1073/confluent-apache-kafka-fundamentals-course-accreditation

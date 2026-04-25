@@ -49,6 +49,7 @@ EOF
 docker container run -d \
     --name producer \
     --net advanced-topics_confluent \
+    -v /etc/ssl/certs:/etc/ssl/certs:ro \
     cnfltraining/vp-producer:v2
 
 echo "Producer up and running!"
